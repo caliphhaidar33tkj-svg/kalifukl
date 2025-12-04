@@ -1,7 +1,7 @@
 <?php
 // --- KONFIGURASI DATABASE AWS RDS ---
 $db_host = 'localhost'; // Endpoint dari RDS console
-$db_user = 'root'; // Username master yang Anda buat di RDS
+$db_user = 'kalif_10'; // Username master yang Anda buat di RDS
 $db_pass = 'kalif'; // Password master yang Anda buat di RDS
 $db_name = 'db_sekolah'; // Nama database yang Anda buat di RDS
 
@@ -17,3 +17,4 @@ if ($mysqli->connect_error) {
 }
 
 ?>
+
